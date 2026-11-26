@@ -94,7 +94,7 @@
   },
   "homepage": {
     "mode": "page",
-    "slug": "welcome"
+    "slug": "abhishek-profile"
   },
   "text": {
     "skip": {
@@ -131,6 +131,10 @@
     },
     "profileColumn": {
       "value": "Profile column",
+      "enabled": true
+    },
+    "layoutColumn": {
+      "value": "Column",
       "enabled": true
     },
     "backgroundPause": {
@@ -361,6 +365,38 @@
       "value": "No media matches these tags.",
       "enabled": true
     },
+    "galleryType": {
+      "value": "Media type",
+      "enabled": true
+    },
+    "galleryAllTypes": {
+      "value": "All media",
+      "enabled": true
+    },
+    "galleryImages": {
+      "value": "Images",
+      "enabled": true
+    },
+    "galleryVideos": {
+      "value": "Videos",
+      "enabled": true
+    },
+    "galleryView": {
+      "value": "Gallery layout",
+      "enabled": true
+    },
+    "galleryGrid": {
+      "value": "Grid",
+      "enabled": true
+    },
+    "galleryCarousel": {
+      "value": "Carousel",
+      "enabled": true
+    },
+    "galleryList": {
+      "value": "List",
+      "enabled": true
+    },
     "galleryCount": {
       "value": "{count} items",
       "enabled": true
@@ -519,7 +555,7 @@
     }
   },
   "branding": {
-    "logo": "/uploads/sample-logo.png",
+    "logo": "/uploads/9a42cc20-9afc-45ce-a81d-e993634bd127.png",
     "favicon": "/uploads/sample-favicon.png",
     "showLogo": true
   },
@@ -622,5 +658,10 @@
       }
     ]
   },
-  "postsPerPage": 3
+  "postsPerPage": 3,
+  "imageDownloads": true,
+  "gallery": {
+    "view": "grid",
+    "allowViewSwitch": true
+  }
 }
