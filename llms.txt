@@ -19,11 +19,12 @@ Published reading material. HTML contains static reading text; document alternat
 - [An afternoon at the movies](https://abhishekchoudhary.github.io/ssb-demo/blog/an-afternoon-at-the-movies/): A little space for someone else’s imagination.
 - [A place to begin](https://abhishekchoudhary.github.io/ssb-demo/blog/a-place-to-begin/): Sample entry: on making a small space for ideas, without needing to know where they lead.
 - [The value of small things](https://abhishekchoudhary.github.io/ssb-demo/blog/the-value-of-small-things/): Sample entry: a notebook, an afternoon walk, and the quiet satisfaction of paying attention.
+- [Abhishek Choudhary](https://abhishekchoudhary.github.io/ssb-demo/): Product leader at Razorpay, previously founder of Coldpress AI. A profile, portrait and career story.
 - [About this little corner](https://abhishekchoudhary.github.io/ssb-demo/about/): A personal journal, made for reading slowly.
 - [About this sample](https://abhishekchoudhary.github.io/ssb-demo/colophon/): A small tour of what is here, and where to change it.
 - [Daylight](https://abhishekchoudhary.github.io/ssb-demo/daylight/): A collection of drawings and a small film.
 - [A small field guide](https://abhishekchoudhary.github.io/ssb-demo/field-guide/): Three printable pages for a slower afternoon.
 - [A little layout studio](https://abhishekchoudhary.github.io/ssb-demo/layout-studio/): Rows, columns and small HTML tools, with a complete static reading experience.
 - [Now](https://abhishekchoudhary.github.io/ssb-demo/now/): A small snapshot of what has my attention.
-- [A small place for good things.](https://abhishekchoudhary.github.io/ssb-demo/): Field notes, little experiments, and things worth keeping.
+- [A small place for good things.](https://abhishekchoudhary.github.io/ssb-demo/welcome/): Field notes, little experiments, and things worth keeping.
 - [Writing room](https://abhishekchoudhary.github.io/ssb-demo/writing-room/): Ten quiet minutes. A blank page. A beginning.

@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#f8f8f3"/><circle cx="24" cy="24" r="16" fill="#355541"/><path d="M24 8a16 16 0 0 1 0 32 19 19 0 0 0 0-32" fill="#afbd9c"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="68 48 376 376" role="img" aria-label="Stupid Simple Blogging">
+  <defs>
+    <g id="spoke">
+      <rect x="-7" y="52" width="14" height="30" rx="1.5" />
+      <rect x="-3.8" y="80" width="7.6" height="62" />
+      <rect x="-9.5" y="140" width="19" height="38" rx="4.5" />
+    </g>
+  </defs>
+  <g fill="#1f2428" stroke="#1f2428">
+    <g fill="none" stroke-width="7" stroke-linecap="butt">
+      <path d="M 121.02 177.31 A 138 138 0 0 1 390.98 177.31" />
+      <path d="M 388.49 353.14 A 198 198 0 0 1 123.51 353.14" />
+    </g>
+    <circle cx="256" cy="148" r="30" stroke="none" />
+    <path stroke="none" d="M 234 236 L 248 195 Q 250.2 193 252.5 195 L 252.5 204 A 3.5 3.5 0 0 0 259.5 204 L 259.5 195 Q 261.8 193 264 195 L 278 236 L 270 239 L 263.5 221 L 248.5 221 L 242 239 Z M 251 213 L 261 213 L 263 218 L 249 218 Z" />
+    <path fill="none" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter" d="M 330.92 210.53 L 298.58 200.02 A 43 43 0 1 1 213.42 200.02 L 181.08 210.53" />
+    <g transform="translate(256 206)">
+      <use href="#spoke" transform="rotate(-72)" />
+      <use href="#spoke" transform="rotate(-54)" />
+      <use href="#spoke" transform="rotate(-36)" />
+      <use href="#spoke" transform="rotate(-18)" />
+      <use href="#spoke" />
+      <use href="#spoke" transform="rotate(18)" />
+      <use href="#spoke" transform="rotate(36)" />
+      <use href="#spoke" transform="rotate(54)" />
+      <use href="#spoke" transform="rotate(72)" />
+    </g>
+  </g>
+</svg>
