@@ -1,6 +1,6 @@
-# Abhishek Choudhary
+# Stupid Simple Blogging
 
-> The personal website of the Abhishek Choudhary
+> Notes on making things, paying attention, and a slower kind of internet.
 
 Published reading material. HTML contains static reading text; document alternatives identify their limits.
 
