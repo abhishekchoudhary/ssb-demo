@@ -36,6 +36,15 @@
       "slot": "before",
       "order": 0,
       "enabled": true
+    },
+    {
+      "id": "abhishek-profile",
+      "label": "Abhishek profile · landing page",
+      "kind": "css",
+      "scope": "all",
+      "slot": "before",
+      "order": 20,
+      "enabled": true
     }
   ]
 }

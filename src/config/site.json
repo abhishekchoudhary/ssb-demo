@@ -1,7 +1,7 @@
 {
-  "title": "Stupid. Simple. Blogging. Here.",
-  "description": "Blogging should be simple. Stupid simple.",
-  "author": "Your name",
+  "title": "Abhishek Choudhary",
+  "description": "The personal website of the Abhishek Choudhary",
+  "author": "Abhishek Choudhary",
   "language": "en",
   "direction": "auto",
   "navigation": [
@@ -555,8 +555,7 @@
     }
   },
   "branding": {
-    "logo": "/uploads/9a42cc20-9afc-45ce-a81d-e993634bd127.png",
-    "favicon": "/uploads/sample-favicon.png",
+    "logo": "/uploads/cddceba3-b9e5-4c15-b6ab-ea04fa8ecd4e.png",
     "showLogo": true
   },
   "layout": {
@@ -658,8 +657,8 @@
       }
     ]
   },
-  "postsPerPage": 3,
   "imageDownloads": true,
+  "postsPerPage": 3,
   "gallery": {
     "view": "grid",
     "allowViewSwitch": true
