@@ -1,7 +1,7 @@
 {
-  "title": "Abhishek Choudhary",
-  "description": "The personal website of the Abhishek Choudhary",
-  "author": "Abhishek Choudhary",
+  "title": "Stupid Simple Blogging",
+  "description": "Notes on making things, paying attention, and a slower kind of internet.",
+  "author": "Your name",
   "language": "en",
   "direction": "auto",
   "navigation": [
@@ -89,9 +89,6 @@
     }
   ],
   "social": [],
-  "background": {
-    "type": "default"
-  },
   "homepage": {
     "mode": "page",
     "slug": "abhishek-profile"
@@ -362,7 +359,7 @@
       "enabled": true
     },
     "galleryEmpty": {
-      "value": "No media matches these tags.",
+      "value": "No media matches these filters.",
       "enabled": true
     },
     "galleryType": {
@@ -555,7 +552,6 @@
     }
   },
   "branding": {
-    "logo": "/uploads/cddceba3-b9e5-4c15-b6ab-ea04fa8ecd4e.png",
     "showLogo": true
   },
   "layout": {

@@ -28,8 +28,6 @@ Before starting, I wrote: **What would make today feel complete?** Not impressiv
 
 By lunch there was a paragraph on the page. It was not the paragraph I expected, which was a good sign.
 
-
-
 ## A quiet minute
 
 [A slow shoreline study, six seconds without sound](/media/sample-shore-film.mp4 "video")

@@ -10,10 +10,7 @@ publishedSlug: abhishek-profile
 background:
   type: color
   color: "#ffffff"
-tags: []
 format: layout
-showHeader: true
-showFooter: true
 ---
 ```ssb-layout
 {

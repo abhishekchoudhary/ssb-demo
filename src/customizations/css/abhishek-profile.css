@@ -31,7 +31,7 @@
 .shell:has(.ac-profile) .media-collection { margin: 0 0 25px; }
 .shell:has(.ac-profile) .media-image { --media-image-height: 100vw; }
 .shell:has(.ac-profile) .media-image img { border-radius: 0; border: 0; max-height: none; outline: 3px solid #0095f6; outline-offset: -13px; }
-.shell:has(.ac-profile) .page-layout-column:last-child > p { margin: 0 0 28px; }
+.shell:has(.ac-profile) .page-layout-column:last-child > p { margin-block: 0 28px; }
 .ac-social { justify-content: space-around; border-top: 1px solid #e5e5e5; padding-top: 10px; }
 .ac-social a { font-size: 18px; }
 @media screen and (min-width: 961px) and (min-height: 601px) {
@@ -46,7 +46,7 @@
   .ac-profile .ac-role { max-width: 350px; margin-inline: auto; }
 }
 @media (max-width: 480px) {
-  .shell:has(.ac-profile) .page-layout-column { padding-inline: 15px; }
+  .shell:has(.ac-profile) .page-layout-column:is(:first-child, :last-child) { padding-inline: 24px; }
   .ac-links a, .ac-social a { min-height: 44px; }
 }
 @media print {
